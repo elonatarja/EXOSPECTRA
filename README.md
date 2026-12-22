@@ -4,7 +4,7 @@
 
 **An independent, open-source journey into the chemistry of distant worlds.**
 
-[Enter the observatory](https://elonaelon000.github.io/EXOSPECTRA/) · [Research sources](#the-science) · [Development roadmap](#roadmap)
+[Enter the observatory](https://elonatarja.github.io/EXOSPECTRA/) · [Research sources](#the-science) · [Development roadmap](#roadmap)
 
 </div>
 
@@ -53,7 +53,7 @@ The browser laboratory includes bounded coordinate-descent template fitting. It 
 ## Run locally
 
 ```bash
-git clone https://github.com/elonaelon000/EXOSPECTRA.git
+git clone https://github.com/elonatarja/EXOSPECTRA.git
 cd EXOSPECTRA
 python3 -m http.server 8000
 ```
@@ -93,7 +93,7 @@ This is an early development project, not a validated atmospheric retrieval tool
 
 ## License & credits
 
-Created by [Elona Tarja](https://github.com/elonaelon000). Original project code is released under the MIT license. External scientific data and imagery retain their respective licenses and attribution requirements. EXOSPECTRA is independent and is not affiliated with NASA.
+Created by [Elona Tarja](https://github.com/elonatarja). Original project code is released under the MIT license. External scientific data and imagery retain their respective licenses and attribution requirements. EXOSPECTRA is independent and is not affiliated with NASA.
 
 ---
 
